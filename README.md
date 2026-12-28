@@ -16,11 +16,17 @@
 
 ## ダウンロード
 
-1. [**Releases**](https://github.com/sasaki-haru/komorebi-mod-manager/releases/latest) を開き、最新版の **Assets** から **`Komorebi-2.2.0-Public-Windows-x64.zip`** を選びます。
+1. [**Releases**](https://github.com/sasaki-haru/komorebi-mod-manager/releases/latest) を開き、最新版の **Assets** から **`Komorebi-2.3.0-Public-Windows-x64.zip`** を選びます。
 2. ZIP を右クリックし、「すべて展開」します。展開先はゲームの Mods フォルダの外を選んでください。
 3. **`Komorebi.exe`** を開きます。初回は表示された Mods の場所を確かめ、「この場所を読み込む」を押します。
 
 .NET Framework 4.8 以降を想定しています。管理者権限は不要です。詳しい使い方は [はじめての方へ](docs/guide.md) と同梱の `README.txt` にあります。
+
+## 英語のまま残った MOD を探す
+
+**未翻訳一覧 → 一部英語** で、日本語と英語が混ざった MOD を探せます。ダブルクリックすると、英語のまま残った行に絞って原文と訳を見比べられます。別ファイルの日本語パッチも照合します。
+
+一覧の確認と手入力には追加ソフトは不要です。自動翻訳には、別途お使いの PC に LM Studio と PLaMo 3 Translate を用意してください。[翻訳の設定と使い方](docs/guide.md)
 
 ## うちのシムで試着する
 
