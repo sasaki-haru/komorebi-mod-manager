@@ -16,7 +16,7 @@
 
 ## ダウンロード
 
-1. [**Releases**](https://github.com/sasaki-haru/komorebi-mod-manager/releases/latest) を開き、最新版の **Assets** から **`Komorebi-2.1.0-Public-Windows-x64.zip`** を選びます。
+1. [**Releases**](https://github.com/sasaki-haru/komorebi-mod-manager/releases/latest) を開き、最新版の **Assets** から **`Komorebi-2.2.0-Public-Windows-x64.zip`** を選びます。
 2. ZIP を右クリックし、「すべて展開」します。展開先はゲームの Mods フォルダの外を選んでください。
 3. **`Komorebi.exe`** を開きます。初回は表示された Mods の場所を確かめ、「この場所を読み込む」を押します。
 
@@ -35,6 +35,10 @@
 「関連 MOD」の左側には選んだファイルに必要なもの、右側にはそれを使うものが並びます。下の例ではリボンを外すと、ワンピースと髪型の両方に影響します。カードをダブルクリックすると、さらに先までたどれます。
 
 ![リボンの部品に依存するワンピースと髪型の2件を表示](images/related.png)
+
+## MOD を更新する
+
+「更新確認」で導入版、作者ページの配布版、更新日を比べられます。ゲームを終了し、配布先のリンクまたは手元の ZIP から更新内容を確認してください。旧版は「お休み中」に残ります。
 
 ## 整理する
 
