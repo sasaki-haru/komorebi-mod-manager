@@ -6,11 +6,11 @@
 <p align="center"><b>The Sims 4 用の試着室と MOD 管理ツール</b><br>Windows 10 / 11（64 ビット） ・ 日本語 ・ 無料</p>
 
 「この ZIP、どれを入れたらいい？」<br>
-「この MOD を外したら、ほかに何が動かなくなる？」
+「翻訳したファイル、どこに置けばいい？」
 
 こもれびは、The Sims 4 の MOD を入れる前に中身とつながりを確かめられる Windows アプリです。自分のシムで服を試したり、ゲームに出てきた英文を探して日本語パッチを作ったりできます。
 
-**[こもれび 2.6.1 をダウンロード](https://github.com/sasaki-haru/komorebi-mod-manager/releases/download/v2.6.1/Komorebi-2.6.1-Public-Windows-x64.zip)**　・　[使い方](docs/guide.md)　・　[今回の変更](https://github.com/sasaki-haru/komorebi-mod-manager/releases/tag/v2.6.1)
+**[こもれび 2.6.2 をダウンロード](https://github.com/sasaki-haru/komorebi-mod-manager/releases/download/v2.6.2/Komorebi-2.6.2-Public-Windows-x64.zip)**　・　[使い方](docs/guide.md)　・　[今回の変更](https://github.com/sasaki-haru/komorebi-mod-manager/releases/tag/v2.6.2)
 
 ![試着室で深緑のワンピースだけを選んで形を確認している画面](images/fitting.png)
 
@@ -18,15 +18,25 @@
 
 ## ダウンロード
 
-1. 上のリンクから **`Komorebi-2.6.1-Public-Windows-x64.zip`** を保存します。配布ファイルは [Releases](https://github.com/sasaki-haru/komorebi-mod-manager/releases/latest) の **Assets** にもあります。
+1. 上のリンクから **`Komorebi-2.6.2-Public-Windows-x64.zip`** を保存します。配布ファイルは [Releases](https://github.com/sasaki-haru/komorebi-mod-manager/releases/latest) の **Assets** にもあります。
 2. ZIP を右クリックし、「すべて展開」します。展開先はゲームの Mods フォルダの外を選んでください。
 3. **`Komorebi.exe`** を開きます。初回は表示された Mods の場所を確かめ、「この場所を読み込む」を押します。
 
 .NET Framework 4.8 以降を想定しています。管理者権限は不要です。詳しい使い方は [はじめての方へ](docs/guide.md) と同梱の `README.txt` にあります。
 
-**2.4 以降をお使いの方へ**　左下の **本体の更新** から更新できます。2.6.0 からも同じ手順で 2.6.1 に進めます。
+**2.4 以降をお使いの方へ**　左下の **本体の更新** を押し、内容を確認して **更新して再起動** を選んでください。
 
 **2.3 以前をお使いの方へ**　旧版を閉じて、新しい ZIP を別のフォルダに展開します。以前と同じ Mods を使い、`KomorebiData` はそのまま残してください。次の更新からは左下の **本体の更新** を使えます。
+
+## 翻訳したら、元の MOD の隣へ
+
+**未翻訳一覧** から MOD を開き、**未翻訳を一括翻訳** を押すと、開始前に配置先が表示されます。訳がそろったら、こもれびが元の MOD と同じフォルダに `!JP_` で始まる日本語パッチを置きます。元のファイルはそのままです。
+
+![架空の Garden.package を手直ししている日本語化画面。下部に自動配置のチェックと配置先、右下に「同じフォルダに配置」があります](images/translation.png)
+
+画面は手入力で訳を直した例です。手で訳したときや、以前の下書きを使いたいときは、右下の **同じフォルダに配置** を押してください。
+
+自動翻訳には LM Studio と PLaMo 3 Translate を使います。ゲーム中や未翻訳・要確認の行が残ったときは自動配置を見送り、下書きを残します。[翻訳の準備と使い方](docs/guide.md)
 
 ## ZIP の中から使いたいものを選ぶ
 
