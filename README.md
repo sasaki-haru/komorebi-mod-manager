@@ -10,7 +10,7 @@
 
 こもれびは、The Sims 4 の MOD を入れる前に中身とつながりを確かめられる Windows アプリです。自分のシムで服を試したり、ゲームに出てきた英文を探して日本語パッチを作ったりできます。
 
-**[こもれび 2.6.2 をダウンロード](https://github.com/sasaki-haru/komorebi-mod-manager/releases/download/v2.6.2/Komorebi-2.6.2-Public-Windows-x64.zip)**　・　[使い方](docs/guide.md)　・　[今回の変更](https://github.com/sasaki-haru/komorebi-mod-manager/releases/tag/v2.6.2)
+**[こもれび 2.6.3 をダウンロード](https://github.com/sasaki-haru/komorebi-mod-manager/releases/download/v2.6.3/Komorebi-2.6.3-Public-Windows-x64.zip)**　・　[使い方](docs/guide.md)　・　[今回の変更](https://github.com/sasaki-haru/komorebi-mod-manager/releases/tag/v2.6.3)
 
 ![試着室で深緑のワンピースだけを選んで形を確認している画面](images/fitting.png)
 
@@ -18,7 +18,7 @@
 
 ## ダウンロード
 
-1. 上のリンクから **`Komorebi-2.6.2-Public-Windows-x64.zip`** を保存します。配布ファイルは [Releases](https://github.com/sasaki-haru/komorebi-mod-manager/releases/latest) の **Assets** にもあります。
+1. 上のリンクから **`Komorebi-2.6.3-Public-Windows-x64.zip`** を保存します。配布ファイルは [Releases](https://github.com/sasaki-haru/komorebi-mod-manager/releases/latest) の **Assets** にもあります。
 2. ZIP を右クリックし、「すべて展開」します。展開先はゲームの Mods フォルダの外を選んでください。
 3. **`Komorebi.exe`** を開きます。初回は表示された Mods の場所を確かめ、「この場所を読み込む」を押します。
 
@@ -27,6 +27,16 @@
 **2.4 以降をお使いの方へ**　左下の **本体の更新** を押し、内容を確認して **更新して再起動** を選んでください。
 
 **2.3 以前をお使いの方へ**　旧版を閉じて、新しい ZIP を別のフォルダに展開します。以前と同じ Mods を使い、`KomorebiData` はそのまま残してください。次の更新からは左下の **本体の更新** を使えます。
+
+## 世帯や区画をマイライブラリに入れる
+
+ZIP やフォルダをドロップすると、世帯・区画・部屋のデータは **マイライブラリ** に分かれて表示されます。下の例では、9 ファイルのうち「楓の家族」の 5 ファイルだけを選んでいます。画像は表示されず、フォルダ名も必要なときだけ確認できます。
+
+![架空の世帯と区画が入った ZIP の取り込み画面。楓の家族だけを選び、画面下に Tray にコピーのボタンがあります](images/tray.png)
+
+ゲームを閉じ、コピー先が正しいことを確認して **Tray にコピー…** を押します。同梱の MOD は **ファイルを選ぶ** から別に取り込みます。[種類の見分け方とコピーの手順](docs/guide.md)
+
+**ファイルを探したいとき**　「同じ ID」や「お休み中」で項目を選び、右の **ファイルの場所を開く** を押すと、エクスプローラーでそのファイルが選択されます。
 
 ## 翻訳したら、元の MOD の隣へ
 
