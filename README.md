@@ -5,12 +5,12 @@
 <h1 align="center">こもれび</h1>
 <p align="center"><b>The Sims 4 用の試着室と MOD 管理ツール</b><br>Windows 10 / 11（64 ビット） ・ 日本語 ・ 無料</p>
 
-「この英語、どの MOD のセリフだろう？」<br>
-「昨日まで遊べたのに、どの MOD を外して試せばいい？」
+「この ZIP、どれを入れたらいい？」<br>
+「この MOD を外したら、ほかに何が動かなくなる？」
 
-こもれびは、ゲームに出てきた英文やエラーの記録から、関係する MOD を探せる Windows アプリです。試着室には自分のシムを呼び、手持ちの服を合わせたり、友達のコーデを試したりできます。
+こもれびは、The Sims 4 の MOD を入れる前に中身とつながりを確かめられる Windows アプリです。自分のシムで服を試したり、ゲームに出てきた英文を探して日本語パッチを作ったりできます。
 
-**[こもれび 2.5.2 をダウンロード](https://github.com/sasaki-haru/komorebi-mod-manager/releases/download/v2.5.2/Komorebi-2.5.2-Public-Windows-x64.zip)**　・　[使い方](docs/guide.md)　・　[今回の変更](https://github.com/sasaki-haru/komorebi-mod-manager/releases/tag/v2.5.2)
+**[こもれび 2.6.1 をダウンロード](https://github.com/sasaki-haru/komorebi-mod-manager/releases/download/v2.6.1/Komorebi-2.6.1-Public-Windows-x64.zip)**　・　[使い方](docs/guide.md)　・　[今回の変更](https://github.com/sasaki-haru/komorebi-mod-manager/releases/tag/v2.6.1)
 
 ![試着室で深緑のワンピースだけを選んで形を確認している画面](images/fitting.png)
 
@@ -18,13 +18,31 @@
 
 ## ダウンロード
 
-1. 上のリンクから **`Komorebi-2.5.2-Public-Windows-x64.zip`** を保存します。配布ファイルは [Releases](https://github.com/sasaki-haru/komorebi-mod-manager/releases/latest) の **Assets** にもあります。
+1. 上のリンクから **`Komorebi-2.6.1-Public-Windows-x64.zip`** を保存します。配布ファイルは [Releases](https://github.com/sasaki-haru/komorebi-mod-manager/releases/latest) の **Assets** にもあります。
 2. ZIP を右クリックし、「すべて展開」します。展開先はゲームの Mods フォルダの外を選んでください。
 3. **`Komorebi.exe`** を開きます。初回は表示された Mods の場所を確かめ、「この場所を読み込む」を押します。
 
 .NET Framework 4.8 以降を想定しています。管理者権限は不要です。詳しい使い方は [はじめての方へ](docs/guide.md) と同梱の `README.txt` にあります。
 
+**2.4 以降をお使いの方へ**　左下の **本体の更新** から更新できます。2.6.0 からも同じ手順で 2.6.1 に進めます。
+
 **2.3 以前をお使いの方へ**　旧版を閉じて、新しい ZIP を別のフォルダに展開します。以前と同じ Mods を使い、`KomorebiData` はそのまま残してください。次の更新からは左下の **本体の更新** を使えます。
+
+## ZIP の中から使いたいものを選ぶ
+
+届いた ZIP やフォルダをこもれびにドロップすると、**取り込みプレビュー** が開きます。左に配布時の階層、右に取り込み先が並びます。たとえば下の例なら、青とピンクから好きな色を選び、必要なら種のファイルを追加します。手元に同じ内容のファイルがあるときは再利用します。
+
+![架空の庭づくり MOD。青・ピンクの択一、任意の種、すでにある同一ファイルを表示した取り込みプレビュー](images/intake.png)
+
+**お休み中に取り込む** を選ぶと、元の ZIP を残してゲームの外に保存します。すぐに使いたいときは **取り込んで使用内容へ** を選び、最後に使用予定のファイルを確認してください。
+
+## その MOD に何が必要か、枝を開いて確かめる
+
+**前提ツリー** では、選んだ MOD が使うものと、その先で必要になるものをたどれます。下の例では、庭づくり MOD が使う Helper に、さらに Base が必要です。追加パックの有無と、旧作との併用にも確認事項があります。
+
+![前提ツリー。Helper の下に Base があり、右側に追加パック EP09 と旧作の併用について注意が出ています](images/requirements.png)
+
+説明書だけを根拠にした候補や別の版が複数ある場合は、自分で選べます。手元にない MOD の自動ダウンロードは行いません。必要な版や読み込み順は作者の案内と照らし合わせてください。
 
 ## こもれびの道具箱
 
