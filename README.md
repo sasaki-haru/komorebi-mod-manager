@@ -6,11 +6,11 @@
 <p align="center"><b>The Sims 4 用の試着室と MOD 管理ツール</b><br>Windows 10 / 11（64 ビット） ・ 日本語 ・ 無料</p>
 
 「この ZIP、どれを入れたらいい？」<br>
-「翻訳したファイル、どこに置けばいい？」
+「日本語にしたのに、シムによって英語が残るのはどうして？」
 
 こもれびは、The Sims 4 の MOD を入れる前に中身とつながりを確かめられる Windows アプリです。自分のシムで服を試したり、ゲームに出てきた英文を探して日本語パッチを作ったりできます。
 
-**[こもれび 2.6.3 をダウンロード](https://github.com/sasaki-haru/komorebi-mod-manager/releases/download/v2.6.3/Komorebi-2.6.3-Public-Windows-x64.zip)**　・　[使い方](docs/guide.md)　・　[今回の変更](https://github.com/sasaki-haru/komorebi-mod-manager/releases/tag/v2.6.3)
+**[こもれび 2.6.4 をダウンロード](https://github.com/sasaki-haru/komorebi-mod-manager/releases/download/v2.6.4/Komorebi-2.6.4-Public-Windows-x64.zip)**　・　[使い方](docs/guide.md)　・　[今回の変更](https://github.com/sasaki-haru/komorebi-mod-manager/releases/tag/v2.6.4)
 
 ![試着室で深緑のワンピースだけを選んで形を確認している画面](images/fitting.png)
 
@@ -18,7 +18,7 @@
 
 ## ダウンロード
 
-1. 上のリンクから **`Komorebi-2.6.3-Public-Windows-x64.zip`** を保存します。配布ファイルは [Releases](https://github.com/sasaki-haru/komorebi-mod-manager/releases/latest) の **Assets** にもあります。
+1. 上のリンクから **`Komorebi-2.6.4-Public-Windows-x64.zip`** を保存します。配布ファイルは [Releases](https://github.com/sasaki-haru/komorebi-mod-manager/releases/latest) の **Assets** にもあります。
 2. ZIP を右クリックし、「すべて展開」します。展開先はゲームの Mods フォルダの外を選んでください。
 3. **`Komorebi.exe`** を開きます。初回は表示された Mods の場所を確かめ、「この場所を読み込む」を押します。
 
@@ -27,6 +27,16 @@
 **2.4 以降をお使いの方へ**　左下の **本体の更新** を押し、内容を確認して **更新して再起動** を選んでください。
 
 **2.3 以前をお使いの方へ**　旧版を閉じて、新しい ZIP を別のフォルダに展開します。以前と同じ Mods を使い、`KomorebiData` はそのまま残してください。次の更新からは左下の **本体の更新** を使えます。
+
+## 名前の記号を残して、英語の部分を訳す
+
+たとえば `{0.SimFirstName}` は、ゲーム中にシムの名前が入る場所です。一方、`{M0.He}{F0.She}` はシムによって表示が変わる言葉です。2.6.4 ではこの違いを読み分け、記号の中の `He` と `She` も訳せます。
+
+以前の訳を直すときは **分岐に英語** で絞り込み、**分岐だけ訳す** を押します。手直しした本文はそのまま残ります。文のほうに英語が残っていれば **本文が英語** で確認できます。
+
+![記号の修正案で、名前の閉じかっこだけを直す行を選択したところ](images/symbols.png)
+
+**記号の修正案** では、原文・現在の訳・修正案を見比べて、選んだ行だけを下書きに反映します。文を訳し直さずにかっこを直したいときは **記号だけを選択** が使えます。
 
 ## 世帯や区画をマイライブラリに入れる
 
