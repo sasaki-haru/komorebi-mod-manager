@@ -10,7 +10,7 @@
 
 こもれびは、The Sims 4 の MOD を入れる前に中身とつながりを確かめられる Windows アプリです。自分のシムで服を試したり、ゲームに出てきた英文を探して日本語パッチを作ったりできます。
 
-**[こもれび 2.6.6 をダウンロード](https://github.com/sasaki-haru/komorebi-mod-manager/releases/download/v2.6.6/Komorebi-2.6.6-Public-Windows-x64.zip)**　・　[使い方](docs/guide.md)　・　[今回の変更](https://github.com/sasaki-haru/komorebi-mod-manager/releases/tag/v2.6.6)
+**[こもれび 2.7.0 をダウンロード](https://github.com/sasaki-haru/komorebi-mod-manager/releases/download/v2.7.0/Komorebi-2.7.0-Public-Windows-x64.zip)**　・　[使い方](docs/guide.md)　・　[今回の変更](https://github.com/sasaki-haru/komorebi-mod-manager/releases/tag/v2.7.0)
 
 ![試着室で深緑のワンピースだけを選んで形を確認している画面](images/fitting.png)
 
@@ -18,7 +18,7 @@
 
 ## ダウンロード
 
-1. 上のリンクから **`Komorebi-2.6.6-Public-Windows-x64.zip`** を保存します。配布ファイルは [Releases](https://github.com/sasaki-haru/komorebi-mod-manager/releases/latest) の **Assets** にもあります。
+1. 上のリンクから **`Komorebi-2.7.0-Public-Windows-x64.zip`** を保存します。配布ファイルは [Releases](https://github.com/sasaki-haru/komorebi-mod-manager/releases/latest) の **Assets** にもあります。
 2. ZIP を右クリックし、「すべて展開」します。展開先はゲームの Mods フォルダの外を選んでください。
 3. **`Komorebi.exe`** を開きます。初回は表示された Mods の場所を確かめ、「この場所を読み込む」を押します。
 
@@ -27,6 +27,12 @@
 **2.4 以降をお使いの方へ**　左下の **本体の更新** を押し、内容を確認して **更新して再起動** を選んでください。
 
 **2.3 以前をお使いの方へ**　旧版を閉じて、新しい ZIP を別のフォルダに展開します。以前と同じ Mods を使い、`KomorebiData` はそのまま残してください。次の更新からは左下の **本体の更新** を使えます。
+
+## まとめて訳す、更新された行だけ訳す
+
+**作者・フォルダ** で絞り込むと、同じ作者の候補や同名のフォルダにある MOD をまとめて選べます。選択内容を確認して **日本語化** を押すと、複数のファイルを続けて訳せます。
+
+MOD を更新したときは **訳の引継ぎ → 照合する → 差分だけ訳して開く** で、新しい行と原文が変わった行を訳せます。前の訳と食い違う行は、配置前に使う訳を選んでください。
 
 ## 訳せた分からゲームで使う
 
@@ -125,7 +131,8 @@ ZIP やフォルダをドロップすると、世帯・区画・部屋のデー�
 ## 整理する
 
 - **お休みにする** で、一時的に使わない MOD をゲームの外に移せます。戻すときは「使用する」を押します。
-- **パックの重複を外す** で、原本を残し、重複を省いた別の一式を作れます。同じ ID でも中身が違うものは残します。
+- **パックの整理・CC 結合** では、重複を省いた別の一式を作れます。同じ ID でも中身が違うものは残します。
+- 単独で使える服や家具の CC は、原本を「お休み中」に退避して 1 ファイルに結合できます。[結合と復元の手順](docs/guide.md#cc-merge) を先にご確認ください。
 - **MOD セット** で、遊び方ごとの組み合わせに名前を付けて切り替えられます。
 
 変更前にはゲームを終了し、大切な Mods とセーブを別に控えてください。「復元」が通常記録するのはファイルの構成です。[データの保存場所と復元方法](docs/guide.md#restore) も確認できます。
