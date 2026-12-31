@@ -38,10 +38,10 @@ MOD の取り込みを確定すると、同梱関係や択一の組、フォル�
 
 「本体の更新」を押すと GitHub に正式版の情報を問い合わせます。更新を実行すると、こもれびは ZIP と照合用の `.sha256`、更新用の署名 `.sig` を取得し、本体に組み込まれた公開鍵で署名を検証します。起動時の自動確認はありません。
 
-更新用の署名は ZIP に対するものです。`Komorebi.exe` 自体には Windows のコード署名が付いていません。手動でダウンロードした ZIP は、[同じリリース](https://github.com/sasaki-haru/komorebi-mod-manager/releases/tag/v2.7.1) の `.sha256` と照合できます。Windows の PowerShell でダウンロード先のフォルダから次を実行します。
+更新用の署名は ZIP に対するものです。`Komorebi.exe` 自体には Windows のコード署名が付いていません。手動でダウンロードした ZIP は、[同じリリース](https://github.com/sasaki-haru/komorebi-mod-manager/releases/tag/v2.8.0) の `.sha256` と照合できます。Windows の PowerShell でダウンロード先のフォルダから次を実行します。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\Komorebi-2.7.1-Public-Windows-x64.zip'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\Komorebi-2.8.0-Public-Windows-x64.zip'
 ```
 
 表示される Hash と `.sha256` の先頭の 64 文字を比較します。大文字・小文字の違いは無視できます。値が異なる場合は実行せず、もう一度配布元を確認してください。
